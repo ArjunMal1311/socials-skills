@@ -1,6 +1,6 @@
 # Socials skills
 
-Thirteen Claude skills for people who make short-form video. Each one does one job, and three of them check
+Fourteen Claude skills for people who make short-form video. Each one does one job, and three of them check
 their work in code, so a skill can fail your idea instead of agreeing with it.
 
 **Not sure where to begin? Use [start-here](skills/start-here/SKILL.md).** Give it one idea, tool or link and it
@@ -27,6 +27,7 @@ brackets.
 | [carousel-builder](skills/carousel-builder/SKILL.md) | One idea into a slide-by-slide carousel with real proof on every slide. |
 | [on-screen-text](skills/on-screen-text/SKILL.md) | Frame-0 headline, captions and callouts so the video works on mute. |
 | [reel-audit](skills/reel-audit/SKILL.md) | A ten-point pre-post check of the actual file, with a timestamp for every verdict. |
+| [paper-story-film](skills/paper-story-film/SKILL.md) | A voiceover into a documentary paper-collage film, no face needed: public-domain photo cut-outs, torn-paper page wipes, numbers counting up as they are said, bar races, a newspaper and stamp. Has scripts. |
 
 **Post and learn**
 
